@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "name": "bochs",
+      "version": 4,
+      "module_bytes": 24640,
+      "package_bytes": 24736,
+      "sha256": "a1f84e738d027496e0ae69b9d273d5e383e67b5fa3634d21731596ae7778ce2a",
+      "vendor": "1234",
+      "devices": [
+        "1111"
+      ],
+      "title": "QEMU standard VGA / Bochs VRAM 2D/3D (virtual test device)",
+      "status": "implemented, VRAM 2D/3D compositing + DISPI page-flip tested live in QEMU",
+      "trial": false,
+      "module_memory_bytes": 28672
+    },
+    {
+      "name": "rx6600",
+      "version": 16,
+      "module_bytes": 1130560,
+      "package_bytes": 1130656,
+      "sha256": "05c8d4f0d12447118d3ed020e9fd55a4bcaa32c8c9800c7ad4f93808d42faf58",
+      "vendor": "1002",
+      "devices": [
+        "73ff",
+        "73ef"
+      ],
+      "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
+      "status": "native HDMI full-Hz modesetting + HDMI audio + PSP v11 firmware auth (sOS/SMU/DMCUB/SDMA/RLC/PFP/ME/CE/MEC) + RDNA2 SDMA 5.2 / GFX10.3 3D / HUBP page-flip; register-model verified, trial-protected on physical hardware",
+      "trial": true,
+      "module_memory_bytes": 1781760
+    }
+  ]
+}
