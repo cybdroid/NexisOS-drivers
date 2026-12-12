@@ -3,32 +3,32 @@
   "packages": [
     {
       "name": "bochs",
-      "version": 6,
+      "version": 7,
       "module_bytes": 28736,
       "package_bytes": 28832,
-      "sha256": "1910c849be7f5e37f22c03430a8d8ce21f5abf20ca284d873edbaa96c4101692",
+      "sha256": "7ca0d9cc4e099c5e5e1810cdc14eebe8234affc150c0f58a0d50e89aabde1177",
       "vendor": "1234",
       "devices": [
         "1111"
       ],
       "title": "QEMU standard VGA / Bochs VRAM 2D/3D (virtual test device)",
-      "status": "implemented, VRAM 2D/3D compositing + DISPI page-flip tested live in QEMU",
+      "status": "v7: VRAM 2D/3D compositing + DISPI page-flip + 800 MHz (up to 300 Hz) ceiling tested live in QEMU",
       "trial": false,
       "module_memory_bytes": 2654208
     },
     {
       "name": "rx6600",
-      "version": 18,
+      "version": 19,
       "module_bytes": 1142848,
       "package_bytes": 1142944,
-      "sha256": "ece78de8bbc3d4e30c0d8432b1099a436ce9c99a81a92b31a79e5fc229e85c7d",
+      "sha256": "4bd84d5d67a106de1a1f0098a1e53aa3639b103b3224a1f640375667a621f2d5",
       "vendor": "1002",
       "devices": [
         "73ff",
         "73ef"
       ],
       "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
-      "status": "v18: native HDMI 50Hz..240Hz modesetting (DPM0 clamp, Linux-aligned SOCCLK/PHYCLK floors, post-SMU DFS sync, 6000ppm SSC tolerance, E-DDC 4-block EDID, rev-5 600MHz HDMI 2.0, smc_dpm_info PPTable append) + HDMI audio + PSP v11 firmware auth + RDNA2 SDMA 5.2 / GFX10.3 3D / HUBP page-flip",
+      "status": "v19: full 50Hz..300Hz (800 MHz) native HDMI modesetting + Above-4G (>64 GiB) VRAM/MMIO support + Navi 23 HDP flush/invalidate coherency + SMU PHYCLK max fallback + PSP v11 SMU/DMCUB/GFX10.3/SDMA 5.2 + HDMI audio + RDNA2 3D/HUBP page-flip",
       "trial": true,
       "module_memory_bytes": 2580480
     }
