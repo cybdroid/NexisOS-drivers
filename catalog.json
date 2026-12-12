@@ -3,10 +3,10 @@
   "packages": [
     {
       "name": "bochs",
-      "version": 4,
+      "version": 5,
       "module_bytes": 24640,
       "package_bytes": 24736,
-      "sha256": "a1f84e738d027496e0ae69b9d273d5e383e67b5fa3634d21731596ae7778ce2a",
+      "sha256": "bfcb89abdb041f746d02cae196af1d028078dbaa5ab6dab601031a7300cf743e",
       "vendor": "1234",
       "devices": [
         "1111"
@@ -14,7 +14,7 @@
       "title": "QEMU standard VGA / Bochs VRAM 2D/3D (virtual test device)",
       "status": "implemented, VRAM 2D/3D compositing + DISPI page-flip tested live in QEMU",
       "trial": false,
-      "module_memory_bytes": 28672
+      "module_memory_bytes": 2650112
     },
     {
       "name": "rx6600",
