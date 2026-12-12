@@ -6,7 +6,7 @@
       "version": 7,
       "module_bytes": 28736,
       "package_bytes": 28832,
-      "sha256": "0c27e102dff2f82af7ba4208d19f9ec7aed358cc214862bc3c4f125955c076be",
+      "sha256": "2ac74f893c76eeda837e97501e8c4174c251a7c38db636b26784eb532061efed",
       "vendor": "1234",
       "devices": [
         "1111"
@@ -18,17 +18,17 @@
     },
     {
       "name": "rx6600",
-      "version": 20,
+      "version": 21,
       "module_bytes": 1146944,
       "package_bytes": 1147040,
-      "sha256": "27f1056a971f911dcae1c32f633c28ab9deaac7816e1964aa0654476d047a218",
+      "sha256": "4fa9f72d0fb2745ca9820db59ae1c8e09a2831b263e90ce79f519cdf2fbd0c43",
       "vendor": "1002",
       "devices": [
         "73ff",
         "73ef"
       ],
       "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
-      "status": "v20: Navi 23 centralized DF C-state PSP order (SMU before SETUP_TMR) + 64 MiB natural TMR alignment + exact GFX_FW_TYPE_* IDs + DMCUB SCRATCH14/OUTBOX0 + embedded PPTable fallback + 50..300 Hz (800 MHz) + CDN cache-busting",
+      "status": "v21: exact Linux Navi 23 IP order (PSP SMU -> SETUP_TMR -> DMCUB before SMU PowerPlay) + zero-DMA UseDefaultPPTable (0x14) first with MMHUB-guarded TransferTableDram2Smu fallback + 50..300 Hz (800 MHz)",
       "trial": true,
       "module_memory_bytes": 2584576
     }
