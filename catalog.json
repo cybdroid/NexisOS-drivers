@@ -6,7 +6,7 @@
       "version": 6,
       "module_bytes": 28736,
       "package_bytes": 28832,
-      "sha256": "a5ba2187e65702cd26d2cde7fefbd2b39384ee3dd780f8330226d2510656efab",
+      "sha256": "1910c849be7f5e37f22c03430a8d8ce21f5abf20ca284d873edbaa96c4101692",
       "vendor": "1234",
       "devices": [
         "1111"
@@ -18,19 +18,19 @@
     },
     {
       "name": "rx6600",
-      "version": 17,
-      "module_bytes": 1138752,
-      "package_bytes": 1138848,
-      "sha256": "61e0f32c0fa75df609c87ebc8e2d0d7da57206a2e6fe301a6c9dae8641220a6d",
+      "version": 18,
+      "module_bytes": 1142848,
+      "package_bytes": 1142944,
+      "sha256": "ece78de8bbc3d4e30c0d8432b1099a436ce9c99a81a92b31a79e5fc229e85c7d",
       "vendor": "1002",
       "devices": [
         "73ff",
         "73ef"
       ],
       "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
-      "status": "native HDMI full-Hz modesetting + HDMI audio + PSP v11 firmware auth (sOS/SMU/DMCUB/SDMA/RLC/PFP/ME/CE/MEC) + RDNA2 SDMA 5.2 / GFX10.3 3D / HUBP page-flip; register-model verified, trial-protected on physical hardware",
+      "status": "v18: native HDMI 50Hz..240Hz modesetting (DPM0 clamp, Linux-aligned SOCCLK/PHYCLK floors, post-SMU DFS sync, 6000ppm SSC tolerance, E-DDC 4-block EDID, rev-5 600MHz HDMI 2.0, smc_dpm_info PPTable append) + HDMI audio + PSP v11 firmware auth + RDNA2 SDMA 5.2 / GFX10.3 3D / HUBP page-flip",
       "trial": true,
-      "module_memory_bytes": 2576384
+      "module_memory_bytes": 2580480
     }
   ]
 }
