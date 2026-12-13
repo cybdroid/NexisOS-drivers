@@ -6,7 +6,7 @@
       "version": 7,
       "module_bytes": 28736,
       "package_bytes": 28832,
-      "sha256": "014976dc9d494c078ec4b43dfe14bf677aaa46f6a75f033d90b0a392ae0f886a",
+      "sha256": "305a87928e5cbde06927ea194aff88b9ccf99f9a4d3434b9de6c1b4c87fa682a",
       "vendor": "1234",
       "devices": [
         "1111"
@@ -18,19 +18,19 @@
     },
     {
       "name": "rx6600",
-      "version": 22,
-      "module_bytes": 1146944,
-      "package_bytes": 1147040,
-      "sha256": "3b9c20490141def9cc1044ea25f4ac23cc2929944b8902a76597e3e1839d40eb",
+      "version": 23,
+      "module_bytes": 958528,
+      "package_bytes": 958624,
+      "sha256": "e384a62fb5ed80b12474864c6e3549e175bbd1e49734860b26829ed914314a01",
       "vendor": "1002",
       "devices": [
         "73ff",
         "73ef"
       ],
       "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
-      "status": "v22: 32 MiB FW area w/ 24 MiB TMR (fits real RX 6600 10240 KiB TMR), exact DMCUB OUTBOX0 Region5+16, exact 292-byte smc_dpm_info append, full MMHUB aperture/TLB isolation, DMCUB DIGX_ENCODER_CONTROL setup, 400ms HDMI 2.0 SCDC lock wait",
+      "status": "v23: silicon-verified Navi23 fixes \u2014 DentIST status mask, HUBP clock-gate tolerance, post-PLL pixel resync, OTG_CLOCK_GATE_DIS exclusion, SMU fallback floor fix, Azalia clock-gating + DTO latch order + SINK_INFO/HBR + AFMT_MEM_PWR/INFO_CONT/DIG_CLOCK_PATTERN, safe display-first probe without uninitialized GFXHUB AUTOLOAD_RLC, exact GC10.3/SDMA5.2 offsets & RLC v2.4 sub-image IDs",
       "trial": true,
-      "module_memory_bytes": 2584576
+      "module_memory_bytes": 2113536
     }
   ]
 }
