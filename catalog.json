@@ -6,7 +6,7 @@
       "version": 7,
       "module_bytes": 28736,
       "package_bytes": 28832,
-      "sha256": "305a87928e5cbde06927ea194aff88b9ccf99f9a4d3434b9de6c1b4c87fa682a",
+      "sha256": "8b7e77869e255bb84ba4faa76ae7b42ee1de9ce9bfffccf0d3edc21d1087d452",
       "vendor": "1234",
       "devices": [
         "1111"
@@ -18,19 +18,19 @@
     },
     {
       "name": "rx6600",
-      "version": 23,
-      "module_bytes": 958528,
-      "package_bytes": 958624,
-      "sha256": "e384a62fb5ed80b12474864c6e3549e175bbd1e49734860b26829ed914314a01",
+      "version": 24,
+      "module_bytes": 962624,
+      "package_bytes": 962720,
+      "sha256": "7cde8949485a56d0dbd7035950794bee2b5ec93a175b80529e7b6456f63e8ee4",
       "vendor": "1002",
       "devices": [
         "73ff",
         "73ef"
       ],
       "title": "AMD Radeon RX 6600 / 6650 XT (Navi23, DCN 3.0.2 + RDNA2 GFX10.3 / SDMA 5.2)",
-      "status": "v23: silicon-verified Navi23 fixes \u2014 DentIST status mask, HUBP clock-gate tolerance, post-PLL pixel resync, OTG_CLOCK_GATE_DIS exclusion, SMU fallback floor fix, Azalia clock-gating + DTO latch order + SINK_INFO/HBR + AFMT_MEM_PWR/INFO_CONT/DIG_CLOCK_PATTERN, safe display-first probe without uninitialized GFXHUB AUTOLOAD_RLC, exact GC10.3/SDMA5.2 offsets & RLC v2.4 sub-image IDs",
+      "status": "v24: real-HW Navi23 dmesg-proven fixes \u2014 PSP always loads SMU microcode before SETUP_TMR when PMFW mailbox is silent (even with stale VBIOS MP1_FIRMWARE_FLAGS=0x1) & waits for real GetSmuVersion + registers driver/tools table addresses before 0x14 + complete MMHUB 2.0.0 L2/identity/PT init; dcn302_timing accepts real UEFI GOP single-OPP OTG_SOURCE_SELECT (SEGMENTS!=0 && SEG1==15); exact per-substep plan diagnostics; audio-only fallback after clean selftest failure with OTG-stop before HUBP-blank order",
       "trial": true,
-      "module_memory_bytes": 2113536
+      "module_memory_bytes": 2117632
     }
   ]
 }
